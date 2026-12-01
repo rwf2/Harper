@@ -305,7 +305,7 @@ dependencies = [
  "grass",
  "jellybean",
  "jwalk",
- "luau0-src",
+ "luau0-src 0.24.1+luau748",
  "memchr",
  "minijinja",
  "mlua",
@@ -522,6 +522,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "luau0-src"
+version = "0.24.1+luau748"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ab2f621c6f730cd6bce953ba86144e1c3acd1e7b4f0032bfac14d31ea2c9fb34"
+dependencies = [
+ "cc",
+]
+
+[[package]]
 name = "memchr"
 version = "2.8.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -566,7 +575,7 @@ dependencies = [
  "cc",
  "cfg-if",
  "libc",
- "luau0-src",
+ "luau0-src 0.22.0+luau740",
  "pkg-config",
 ]
 
